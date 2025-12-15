@@ -1,0 +1,17 @@
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\bin\Debug\LibraryWinForms.exe.config
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\bin\Debug\LibraryWinForms.exe
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\bin\Debug\LibraryWinForms.pdb
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.Properties.Resources.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.exe
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.pdb
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.exe.config
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.FormBooks.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.FormBorrowers.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.FormDashboard.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.FormRecords.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.Form1.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.FormBooks1.resources
+C:\Users\Administrator\source\repos\LibraryWinForms\LibraryWinForms\obj\Debug\LibraryWinForms.Form2.resources

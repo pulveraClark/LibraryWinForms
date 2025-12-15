@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="LibraryDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Book">
+    <Key>
+      <PropertyRef Name="BookID" />
+    </Key>
+    <Property Name="BookID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Title" Type="String" MaxLength="200" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Author" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Records" Relationship="Self.FK__Records__BookID__4D94879B" FromRole="Books" ToRole="Records" />
+  </EntityType>
+  <EntityType Name="Borrower">
+    <Key>
+      <PropertyRef Name="BorrowerID" />
+    </Key>
+    <Property Name="BorrowerID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" MaxLength="150" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Contact" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Records" Relationship="Self.FK__Records__Borrowe__4E88ABD4" FromRole="Borrowers" ToRole="Records" />
+  </EntityType>
+  <EntityType Name="Record">
+    <Key>
+      <PropertyRef Name="RecordID" />
+    </Key>
+    <Property Name="RecordID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BookID" Type="Int32" Nullable="false" />
+    <Property Name="BorrowerID" Type="Int32" Nullable="false" />
+    <Property Name="BorrowDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="ReturnDate" Type="DateTime" Precision="0" />
+    <Property Name="Returned" Type="Boolean" />
+    <NavigationProperty Name="Book" Relationship="Self.FK__Records__BookID__4D94879B" FromRole="Records" ToRole="Books" />
+    <NavigationProperty Name="Borrower" Relationship="Self.FK__Records__Borrowe__4E88ABD4" FromRole="Records" ToRole="Borrowers" />
+  </EntityType>
+  <Association Name="FK__Records__BookID__4D94879B">
+    <End Role="Books" Type="Self.Book" Multiplicity="1" />
+    <End Role="Records" Type="Self.Record" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Books">
+        <PropertyRef Name="BookID" />
+      </Principal>
+      <Dependent Role="Records">
+        <PropertyRef Name="BookID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Records__Borrowe__4E88ABD4">
+    <End Role="Borrowers" Type="Self.Borrower" Multiplicity="1" />
+    <End Role="Records" Type="Self.Record" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Borrowers">
+        <PropertyRef Name="BorrowerID" />
+      </Principal>
+      <Dependent Role="Records">
+        <PropertyRef Name="BorrowerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="LibraryDBEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Books" EntityType="Self.Book" />
+    <EntitySet Name="Borrowers" EntityType="Self.Borrower" />
+    <EntitySet Name="Records" EntityType="Self.Record" />
+    <AssociationSet Name="FK__Records__BookID__4D94879B" Association="Self.FK__Records__BookID__4D94879B">
+      <End Role="Books" EntitySet="Books" />
+      <End Role="Records" EntitySet="Records" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Records__Borrowe__4E88ABD4" Association="Self.FK__Records__Borrowe__4E88ABD4">
+      <End Role="Borrowers" EntitySet="Borrowers" />
+      <End Role="Records" EntitySet="Records" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
